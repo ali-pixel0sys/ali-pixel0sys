@@ -1,16 +1,32 @@
-## Hi there 👋
+Clear intro --
+# Hi there, I'm Alex Rivera 👋
 
-<!--
-**ali-pixel0sys/ali-pixel0sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Web Developer & Open-Source Enthusiast focused on building clean, fast, and practical web applications.
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🔭 Currently building **TaskFlow**, a lightweight project tracker for small teams
+- 🌱 Exploring modern cloud deployments and API performance optimization
+- 💬 Ask me about **JavaScript, PHP/Laravel, REST APIs, and database design**
+- ⚡ Fun fact: I love automating repetitive daily workflows with small scripts
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+- **Frontend:** HTML5, CSS3, JavaScript, Next.js, Tailwind CSS
+- **Backend:** PHP, Laravel, Node.js, RESTful APIs
+- **Databases:** MySQL, PostgreSQL
+- **Tools:** Git, GitHub, Docker, VS Code, Linux
+
+---
+
+### 📌 Featured Projects
+- **[TaskFlow App](https://github.com/username/taskflow)** — Minimalist task & team collaboration tool with role-based access.
+- **[QuickConvert CLI](https://github.com/username/quickconvert)** — Fast command-line utility for batch file and data formatting.
+- **[API Starter Kit](https://github.com/username/api-starter)** — Production-ready REST API boilerplate with authentication and rate limiting.
+
+---
+
+### 📫 Connect With Me
+- **Portfolio:** [alexrivera.dev](https://example.com)
+- **LinkedIn:** [linkedin.com/in/alexrivera](https://linkedin.com)
+- **Email:** alex@example.com
